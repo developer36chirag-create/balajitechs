@@ -1,0 +1,173 @@
+.service-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.service-detail-media {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.service-detail-media img {
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+}
+
+.service-benefits {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 28px 0 32px;
+}
+
+.service-benefit {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  font-weight: 600;
+  font-size: 0.94rem;
+}
+
+.service-benefit svg {
+  color: var(--gold-600);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.service-workflow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.service-workflow-step {
+  padding: 30px 24px;
+  position: relative;
+}
+
+.service-workflow-step .step-num {
+  font-family: var(--font-fraunces);
+  font-size: 2rem;
+  color: var(--gold-500);
+  margin-bottom: 14px;
+  display: block;
+}
+
+.service-workflow-step h4 {
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+  color: var(--paper);
+}
+
+.service-workflow-step p {
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.68);
+  line-height: 1.6;
+}
+
+.service-work-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.service-work-item {
+  position: relative;
+  display: block;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  aspect-ratio: 4 / 5;
+  background: var(--navy-900);
+}
+
+.service-work-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s var(--ease-out);
+}
+
+.service-work-item:hover img {
+  transform: scale(1.06);
+}
+
+.service-work-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(10, 18, 38, 0.92), rgba(10, 18, 38, 0) 55%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 22px;
+}
+
+.service-work-overlay span:first-child {
+  color: var(--gold-400);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.service-work-overlay strong {
+  color: var(--paper);
+  font-family: var(--font-fraunces);
+  font-size: 1.1rem;
+  margin-top: 4px;
+}
+
+.service-work-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  color: var(--paper);
+  font-size: 0.76rem;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.related-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.related-service-card {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.related-service-card h4 {
+  font-size: 1.05rem;
+}
+
+.related-service-card p {
+  font-size: 0.86rem;
+  color: var(--slate);
+}
+
+.related-service-card .btn-ghost {
+  align-self: flex-start;
+  margin-top: 6px;
+}
+
+@media (max-width: 1000px) {
+  .service-detail-grid { grid-template-columns: 1fr; }
+  .service-workflow { grid-template-columns: repeat(2, 1fr); }
+  .related-services-grid { grid-template-columns: 1fr; }
+  .service-work-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 560px) {
+  .service-benefits { grid-template-columns: 1fr; }
+  .service-work-grid { grid-template-columns: 1fr; }
+  .service-workflow { grid-template-columns: 1fr; }
+}
