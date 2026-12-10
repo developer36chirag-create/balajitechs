@@ -76,7 +76,7 @@ export default function Footer() {
               <MapPin size={16} />
               <span>
                 Office-403,404, Possible Triangle, Mavdi Main Road, Opp.
-                Sanskar Sanidhya, Rajkot – 360004
+                Haridarshan School, Rajkot – 360004
               </span>
             </li>
             <li>

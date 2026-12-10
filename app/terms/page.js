@@ -113,8 +113,8 @@ export default function TermsPage() {
               <li>Email: <a href="mailto:info@balajitechs.com">info@balajitechs.com</a></li>
               <li>Phone: <a href="tel:+918780290170">+91 87802 90170</a></li>
               <li>
-                Office: Office-403,404, Possible Triangle, Mavdi Main Road, Opp. Sanskar
-                Sanidhya, Rajkot &ndash; 360004, Gujarat, India
+                Office: Office-403,404, Possible Triangle, Mavdi Main Road, Opp. Haridarshan
+                School, Rajkot &ndash; 360004, Gujarat, India
               </li>
             </ul>
           </Reveal>

@@ -50,7 +50,7 @@ export default function ContactPage() {
               <span className="icon-wrap"><MapPin size={19} /></span>
               <div>
                 <strong>Address</strong>
-                <p>Office-403,404, Possible Triangle, Mavdi Main Road, Opp. Sanskar Sanidhya, Rajkot – 360004</p>
+                <p>Office-403,404, Possible Triangle, Mavdi Main Road, Opp. Haridarshan School, Rajkot – 360004</p>
               </div>
             </div>
             <div className="contact-info-item">

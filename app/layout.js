@@ -72,7 +72,7 @@ const organizationSchema = {
   priceRange: "$$",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Office-403,404, Possible Triangle, Mavdi Main Road, Opp. Sanskar Sanidhya",
+    streetAddress: "Office-403,404, Possible Triangle, Mavdi Main Road, Opp. Haridarshan School",
     addressLocality: "Rajkot",
     addressRegion: "Gujarat",
     postalCode: "360004",
