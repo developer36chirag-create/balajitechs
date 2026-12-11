@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import emailjs from "@emailjs/browser";
 import { Loader2, CheckCircle2, AlertTriangle } from "lucide-react";
 
 const INTERESTS = [
@@ -84,32 +85,27 @@ export default function ContactForm() {
 
     const firstName = form.firstName.value.trim();
     const lastName = form.lastName.value.trim();
-    const data = {
-      firstName,
-      lastName,
+    const templateParams = {
+      first_name: firstName,
+      last_name: lastName,
       email: emailValue,
-      phone: phoneValue,
+      phone: phoneValue || "—",
       interest: form.interest.value,
       message: form.message.value.trim(),
     };
 
     try {
-      const res = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(data),
-      });
-      const json = await res.json();
-      if (!res.ok || !json.ok) {
-        setStatus("error");
-        setErrorMsg(json.error || "Something went wrong. Please try again.");
-        return;
-      }
+      await emailjs.send(
+        process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID,
+        process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID,
+        templateParams,
+        { publicKey: process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY }
+      );
       setStatus("success");
       form.reset();
     } catch {
       setStatus("error");
-      setErrorMsg("Network error — please check your connection and try again.");
+      setErrorMsg("We couldn't send your message right now. Please try again shortly or email info@balajitechs.com.");
     }
   }
 
