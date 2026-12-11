@@ -51,9 +51,22 @@ export default function Header() {
   }, []);
 
   useEffect(() => {
-    document.body.style.overflow = mobileOpen ? "hidden" : "";
+    // Plain `overflow: hidden` on body doesn't stop background scroll on iOS
+    // Safari, so the body is pinned with `position: fixed` instead and the
+    // scroll offset is restored on close.
+    if (!mobileOpen) return;
+    const scrollY = window.scrollY;
+    const { style } = document.body;
+    style.position = "fixed";
+    style.top = `-${scrollY}px`;
+    style.left = "0";
+    style.right = "0";
     return () => {
-      document.body.style.overflow = "";
+      style.position = "";
+      style.top = "";
+      style.left = "";
+      style.right = "";
+      window.scrollTo(0, scrollY);
     };
   }, [mobileOpen]);
 

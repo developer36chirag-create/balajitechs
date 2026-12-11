@@ -62,7 +62,7 @@ legend {
   border-radius: var(--radius-sm);
   border: 1.5px solid var(--line);
   font: inherit;
-  font-size: 0.95rem;
+  font-size: 1rem; /* <16px here makes iOS Safari zoom the page on focus */
   background: var(--paper);
   resize: vertical;
 }

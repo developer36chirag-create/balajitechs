@@ -53,6 +53,10 @@
 
 html {
   scroll-behavior: smooth;
+  /* body's overflow-x doesn't clip position:fixed descendants (header,
+     mobile menu overlay) since their containing block is the viewport,
+     not body — this is needed too, or they can force horizontal scroll. */
+  overflow-x: hidden;
 }
 
 @media (prefers-reduced-motion: reduce) {
