@@ -54,7 +54,16 @@ const STORY = [
   },
 ];
 
-const TECH = ["WordPress", "Shopify", "ClickFunnels", "GoHighLevel", "Kartra", "Wix", "Kajabi", "Unbounce", "GrooveFunnels"];
+const TECH = [
+  "WordPress", "Shopify", "ClickFunnels", "GoHighLevel", "Kartra", "Wix", "Kajabi", "Unbounce", "GrooveFunnels",
+  "Webflow", "Squarespace", "Framer", "Elementor", "Divi",
+  "WooCommerce", "BigCommerce",
+  "Leadpages", "Instapage", "Systeme.io", "Replo",
+  "HubSpot", "Klaviyo", "Mailchimp", "ActiveCampaign",
+  "Zapier", "Make", "Calendly", "Jobber",
+  "Figma", "React", "Next.js",
+  "Google Analytics 4", "Google Tag Manager", "Meta Pixel", "Hotjar",
+];
 
 const INDUSTRIES = [
   "FinTech & Banking",
