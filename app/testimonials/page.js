@@ -1,6 +1,7 @@
 import PageHero from "@/components/PageHero";
 import Reveal from "@/components/Reveal";
 import TestimonialSwitcher from "@/components/TestimonialSwitcher";
+import VideoTestimonials from "@/components/VideoTestimonials";
 import { FEATURED_TESTIMONIALS, CLIENT_REVIEWS, ALL_TESTIMONIALS } from "@/lib/testimonials";
 import "./testimonials.css";
 
@@ -42,6 +43,16 @@ export default function TestimonialsPage() {
       </section>
 
       <section className="section surface-cream">
+        <div className="container">
+          <Reveal className="section-head">
+            <span className="eyebrow">Hear It From Them</span>
+            <h2>Real clients, real video testimonials</h2>
+          </Reveal>
+          <VideoTestimonials items={FEATURED_TESTIMONIALS} />
+        </div>
+      </section>
+
+      <section className="section surface-cream section-pt-0">
         <div className="container">
           <Reveal className="section-head">
             <span className="eyebrow">More feedback</span>

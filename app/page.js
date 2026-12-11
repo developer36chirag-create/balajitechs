@@ -8,6 +8,7 @@ import Counter from "@/components/Counter";
 import ServicesShowcase from "@/components/ServicesShowcase";
 import HorizontalRail from "@/components/HorizontalRail";
 import TestimonialSwitcher from "@/components/TestimonialSwitcher";
+import VideoTestimonials from "@/components/VideoTestimonials";
 import Magnetic from "@/components/Magnetic";
 import Faq from "@/components/Faq";
 import { FEATURED_TESTIMONIALS } from "@/lib/testimonials";
@@ -247,6 +248,17 @@ export default function HomePage() {
           <Reveal>
             <TestimonialSwitcher items={FEATURED_TESTIMONIALS} />
           </Reveal>
+        </div>
+      </section>
+
+      {/* ============ VIDEO TESTIMONIALS ============ */}
+      <section className="section surface-cream">
+        <div className="container">
+          <Reveal className="section-head">
+            <span className="eyebrow">Hear It From Them</span>
+            <h2>Real clients, real video testimonials</h2>
+          </Reveal>
+          <VideoTestimonials items={FEATURED_TESTIMONIALS} />
         </div>
       </section>
 
