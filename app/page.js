@@ -17,7 +17,7 @@ import "./home.css";
 export const metadata = {
   title: "Web Development Company in Rajkot",
   description:
-    "Balaji Technologies delivers custom web development, web design, SEO and CRM/GoHighLevel solutions from Rajkot, Gujarat — 10+ years of IT expertise, 300+ projects delivered.",
+    "Balaji Technologies delivers custom web development, web design, SEO and CRM/GoHighLevel solutions from Rajkot, Gujarat — 10+ years, 300+ projects delivered.",
   alternates: { canonical: "/" },
 };
 

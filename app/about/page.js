@@ -27,7 +27,7 @@ import "./about.css";
 export const metadata = {
   title: "About Us",
   description:
-    "Balaji Technologies is a Rajkot-based web development and GoHighLevel agency — 10+ years of IT expertise, 300+ projects delivered, shaping businesses through technology.",
+    "Balaji Technologies is a Rajkot-based web development and GoHighLevel agency — 10+ years of IT expertise, 300+ projects delivered for clients worldwide.",
   alternates: { canonical: "/about" },
 };
 

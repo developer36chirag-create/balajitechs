@@ -19,12 +19,11 @@ const STATIC_ROUTES = [
   "/terms",
 ];
 
-const BUILD_DATE = "2026-11-28";
-
 export default function sitemap() {
+  const buildDate = new Date();
   const staticEntries = STATIC_ROUTES.map((route) => ({
     url: `${BASE_URL}${route}`,
-    lastModified: BUILD_DATE,
+    lastModified: buildDate,
     changeFrequency: route === "" ? "weekly" : "monthly",
     priority: route === "" ? 1 : 0.7,
   }));

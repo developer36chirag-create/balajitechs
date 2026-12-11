@@ -24,7 +24,7 @@ export default function Footer() {
           </p>
           <div className="footer-social">
             <a
-              href="https://www.linkedin.com/"
+              href="https://in.linkedin.com/company/balaji-technologies-info"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Balaji Technologies on LinkedIn"
@@ -34,7 +34,7 @@ export default function Footer() {
               </svg>
             </a>
             <a
-              href="https://www.instagram.com/"
+              href="https://www.instagram.com/balaji_techs_itservices/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Balaji Technologies on Instagram"

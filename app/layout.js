@@ -44,13 +44,15 @@ export const metadata = {
     url: "https://www.balajitechs.com",
     siteName: "Balaji Technologies",
     type: "website",
-    images: [{ url: "/assets/images/logo.png", width: 1200, height: 630 }],
+    locale: "en_IN",
+    images: [{ url: "/assets/images/og-image.png", width: 1200, height: 630, alt: "Balaji Technologies — Web Development, Design, SEO & CRM" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Balaji Technologies | Web Development & GoHighLevel Experts",
     description:
       "Smart, fast and affordable web development, design, SEO and CRM services from a Rajkot-based agency.",
+    images: [{ url: "/assets/images/og-image.png", width: 1200, height: 630, alt: "Balaji Technologies — Web Development, Design, SEO & CRM" }],
   },
   alternates: {
     canonical: "/",
@@ -65,7 +67,7 @@ const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   name: "Balaji Technologies",
-  image: "https://www.balajitechs.com/assets/images/logo.png",
+  image: "https://www.balajitechs.com/icon.png",
   url: "https://www.balajitechs.com",
   telephone: "+91-8780290170",
   email: "info@balajitechs.com",
@@ -86,7 +88,10 @@ const organizationSchema = {
       closes: "19:00",
     },
   ],
-  sameAs: ["https://www.linkedin.com/", "https://www.instagram.com/"],
+  sameAs: [
+    "https://in.linkedin.com/company/balaji-technologies-info",
+    "https://www.instagram.com/balaji_techs_itservices/",
+  ],
 };
 
 const websiteSchema = {
